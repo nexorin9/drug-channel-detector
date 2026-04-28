@@ -1,0 +1,222 @@
+[
+  {
+    "prescriptionId": "RX20260428001",
+    "patientId": "P001",
+    "department": "肿瘤内科",
+    "doctor": "张主任",
+    "drugCode": "H002",
+    "drugName": "泽布替尼胶囊",
+    "usage": "80mg 每日一次",
+    "diagnosis": "华氏巨球蛋白血症",
+    "prescriptionTime": "2026-04-28T09:15:00"
+  },
+  {
+    "prescriptionId": "RX20260428002",
+    "patientId": "P002",
+    "department": "肿瘤内科",
+    "doctor": "李医生",
+    "drugCode": "H004",
+    "drugName": "信迪利单抗注射液",
+    "usage": "100mg 每周一次",
+    "diagnosis": "经典型霍奇金淋巴瘤",
+    "prescriptionTime": "2026-04-28T10:30:00"
+  },
+  {
+    "prescriptionId": "RX20260427001",
+    "patientId": "P003",
+    "department": "肿瘤内科",
+    "doctor": "张主任",
+    "drugCode": "H002",
+    "drugName": "泽布替尼胶囊",
+    "usage": "80mg 每日一次",
+    "diagnosis": "华氏巨球蛋白血症",
+    "prescriptionTime": "2026-04-27T14:20:00"
+  },
+  {
+    "prescriptionId": "RX20260427002",
+    "patientId": "P004",
+    "department": "血液科",
+    "doctor": "王医生",
+    "drugCode": "H004",
+    "drugName": "信迪利单抗注射液",
+    "usage": "100mg 每周一次",
+    "diagnosis": "经典型霍奇金淋巴瘤",
+    "prescriptionTime": "2026-04-27T15:45:00"
+  },
+  {
+    "prescriptionId": "RX20260426001",
+    "patientId": "P005",
+    "department": "肿瘤内科",
+    "doctor": "李医生",
+    "drugCode": "H001",
+    "drugName": "阿帕替尼片",
+    "usage": "250mg 每日一次",
+    "diagnosis": "晚期胃癌",
+    "prescriptionTime": "2026-04-26T08:30:00"
+  },
+  {
+    "prescriptionId": "RX20260426002",
+    "patientId": "P006",
+    "department": "呼吸科",
+    "doctor": "赵医生",
+    "drugCode": "H003",
+    "drugName": "度伐利尤单抗注射液",
+    "usage": "120mg 每两周一次",
+    "diagnosis": "III期非小细胞肺癌",
+    "prescriptionTime": "2026-04-26T11:00:00"
+  },
+  {
+    "prescriptionId": "RX20260425001",
+    "patientId": "P007",
+    "department": "肿瘤内科",
+    "doctor": "张主任",
+    "drugCode": "H005",
+    "drugName": "特瑞普利单抗注射液",
+    "usage": "80mg 每两周一次",
+    "diagnosis": "黑色素瘤",
+    "prescriptionTime": "2026-04-25T09:00:00"
+  },
+  {
+    "prescriptionId": "RX20260425002",
+    "patientId": "P008",
+    "department": "肿瘤内科",
+    "doctor": "李医生",
+    "drugCode": "H002",
+    "drugName": "泽布替尼胶囊",
+    "usage": "80mg 每日一次",
+    "diagnosis": "华氏巨球蛋白血症",
+    "prescriptionTime": "2026-04-25T14:30:00"
+  },
+  {
+    "prescriptionId": "RX20260424001",
+    "patientId": "P009",
+    "department": "妇科",
+    "doctor": "刘医生",
+    "drugCode": "H006",
+    "drugName": "卡铂注射液",
+    "usage": "300mg 每周期",
+    "diagnosis": "卵巢癌化疗",
+    "prescriptionTime": "2026-04-24T10:15:00"
+  },
+  {
+    "prescriptionId": "RX20260424002",
+    "patientId": "P010",
+    "department": "肿瘤内科",
+    "doctor": "王医生",
+    "drugCode": "H007",
+    "drugName": "紫杉醇注射液",
+    "usage": "150mg 每周期",
+    "diagnosis": "乳腺癌化疗",
+    "prescriptionTime": "2026-04-24T16:00:00"
+  },
+  {
+    "prescriptionId": "RX20260420001",
+    "patientId": "P011",
+    "department": "泌尿外科",
+    "doctor": "陈医生",
+    "drugCode": "H010",
+    "drugName": "甲磺酸伊马替尼片",
+    "usage": "400mg 每日一次",
+    "diagnosis": "胃肠道间质瘤",
+    "prescriptionTime": "2026-04-20T08:45:00"
+  },
+  {
+    "prescriptionId": "RX20260415001",
+    "patientId": "P012",
+    "department": "肿瘤内科",
+    "doctor": "张主任",
+    "drugCode": "H004",
+    "drugName": "信迪利单抗注射液",
+    "usage": "100mg 每周一次",
+    "diagnosis": "经典型霍奇金淋巴瘤",
+    "prescriptionTime": "2026-04-15T09:30:00"
+  },
+  {
+    "prescriptionId": "RX20260410001",
+    "patientId": "P013",
+    "department": "呼吸科",
+    "doctor": "赵医生",
+    "drugCode": "H003",
+    "drugName": "度伐利尤单抗注射液",
+    "usage": "120mg 每两周一次",
+    "diagnosis": "III期非小细胞肺癌",
+    "prescriptionTime": "2026-04-10T11:30:00"
+  },
+  {
+    "prescriptionId": "RX20260405001",
+    "patientId": "P014",
+    "department": "血液科",
+    "doctor": "王医生",
+    "drugCode": "H009",
+    "drugName": "注射用环磷酰胺",
+    "usage": "600mg 每周期",
+    "diagnosis": "恶性淋巴瘤",
+    "prescriptionTime": "2026-04-05T14:00:00"
+  },
+  {
+    "prescriptionId": "RX20260401001",
+    "patientId": "P015",
+    "department": "肿瘤内科",
+    "doctor": "李医生",
+    "drugCode": "H008",
+    "drugName": "多西他赛注射液",
+    "usage": "100mg 每周期",
+    "diagnosis": "非小细胞肺癌化疗",
+    "prescriptionTime": "2026-04-01T10:00:00"
+  },
+  {
+    "prescriptionId": "RX20260328001",
+    "patientId": "P016",
+    "department": "妇科",
+    "doctor": "刘医生",
+    "drugCode": "H006",
+    "drugName": "卡铂注射液",
+    "usage": "300mg 每周期",
+    "diagnosis": "卵巢癌化疗",
+    "prescriptionTime": "2026-03-28T15:20:00"
+  },
+  {
+    "prescriptionId": "RX20260325001",
+    "patientId": "P017",
+    "department": "肿瘤内科",
+    "doctor": "张主任",
+    "drugCode": "H001",
+    "drugName": "阿帕替尼片",
+    "usage": "250mg 每日一次",
+    "diagnosis": "晚期胃癌",
+    "prescriptionTime": "2026-03-25T09:15:00"
+  },
+  {
+    "prescriptionId": "RX20260320001",
+    "patientId": "P018",
+    "department": "皮肤科",
+    "doctor": "周医生",
+    "drugCode": "H005",
+    "drugName": "特瑞普利单抗注射液",
+    "usage": "80mg 每两周一次",
+    "diagnosis": "黑色素瘤",
+    "prescriptionTime": "2026-03-20T11:45:00"
+  },
+  {
+    "prescriptionId": "RX20260315001",
+    "patientId": "P019",
+    "department": "泌尿外科",
+    "doctor": "陈医生",
+    "drugCode": "H010",
+    "drugName": "甲磺酸伊马替尼片",
+    "usage": "400mg 每日一次",
+    "diagnosis": "慢性髓性白血病",
+    "prescriptionTime": "2026-03-15T08:30:00"
+  },
+  {
+    "prescriptionId": "RX20260310001",
+    "patientId": "P020",
+    "department": "肿瘤内科",
+    "doctor": "王医生",
+    "drugCode": "H007",
+    "drugName": "紫杉醇注射液",
+    "usage": "150mg 每周期",
+    "diagnosis": "乳腺癌化疗",
+    "prescriptionTime": "2026-03-10T14:00:00"
+  }
+]

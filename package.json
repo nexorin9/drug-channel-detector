@@ -1,0 +1,30 @@
+{
+  "name": "drug-channel-detector",
+  "version": "1.0.0",
+  "description": "国谈药双通道保障联动检测器 - 交叉比对医保目录、药房库存与处方明细，发现断裂链条",
+  "main": "dist/api/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/api/server.ts",
+    "build": "tsc",
+    "start": "node dist/api/server.js",
+    "lint": "eslint src --ext .ts",
+    "python": "python src/engine/run_detection.py"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.55.0",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.2"
+  }
+}
